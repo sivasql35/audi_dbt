@@ -1,0 +1,1 @@
+{{ codegen.generate_source(schema_name= 'bronze', database_name= 'audi_db', name='audi') }}

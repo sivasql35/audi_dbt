@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: audi
+    database: audi_dev_db
+    schema: raw
+    tables:
+      - name: raw_customers
+      - name: raw_inventory
+      - name: raw_sales
+      - name: raw_service_records
+      - name: raw_vehicles
