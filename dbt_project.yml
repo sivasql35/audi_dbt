@@ -40,3 +40,23 @@ models:
     # Applies to all files under models/example/
     example:
       +materialized: table
+    
+    bronze:
+      +materialized: view
+      +schema: bronze
+      +tags: dbt_bronze
+
+    silver: 
+      +materialized: table
+      +schema: silver
+      +tags: dbt_silver
+      +snowflake_warehouse: audi_wh
+
+    gold: 
+      +materialized: table
+      +transient: false
+      +schema: gold
+      +snowflake_warehouse: audi_wh
+      +tags: dbt_gold
+      
+
