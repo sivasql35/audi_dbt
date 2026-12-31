@@ -11,8 +11,7 @@
 
 with source_data as (
 
-    select * as id
-    where 1=1
+    select 1 as id
 
 )
 
