@@ -1,0 +1,8 @@
+seeds:
+  - name: color_seeds
+    config: 
+      delimiter: ','
+      column_types: 
+        colour_code: int
+        colour: varchar(40)
+        

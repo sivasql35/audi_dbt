@@ -9,7 +9,7 @@ source as (
 renamed as (
 
     select
-        TRIM(inventory_id)              as inventory_id,
+        TRIM(inventory_id)              as inventory_id ,
         TRIM(vehicle_id)                as vehicle_id,
         INITCAP(TRIM(showroom_city))    as showroom_city,
         COALESCE(stock_qty,0)           as stock_quantity,
