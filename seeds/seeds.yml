@@ -5,4 +5,11 @@ seeds:
       column_types: 
         colour_code: int
         colour: varchar(40)
+  - name: color_seeds2
+    config: 
+      delimiter: ","
+      column_types: 
+        colour_code: int
+        colour: varchar(40)
+
         
